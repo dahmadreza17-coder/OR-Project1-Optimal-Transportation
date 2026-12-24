@@ -1,0 +1,6 @@
+Method,Objective,Iterations,Time (ms),eps_p,eps_n,eps_d,eps_g
+Revised Simplex (NW + Bland),1060.0,3,0.9548,0.0,0.0,0.0,0.0
+MODI (NW Corner),1060.0,3,0.38,0.0,0.0,0.0,0.0
+MODI (Least Cost),1060.0,2,0.6855,0.0,0.0,0.0,0.0
+Accelerated MODI (Least Cost),1060.0,2,0.3945,0.0,0.0,0.0,0.0
+CVXPY (HIGHS),1060.0,7,4.4888,0.0,0.0,0.0,0.0
